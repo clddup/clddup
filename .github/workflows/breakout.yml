@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Generate light and dark SVGs
-        uses: clddup/contribution-breakout@47e4427f141debff3dc1f81285bcec0619f3dd01 # v0.1.0
+        uses: clddup/contribution-breakout@9647d2c01421e235dcc644b4d0ed210167662e7d # v0.1.1
 
       - name: Publish animations to the breakout-output branch
         uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
